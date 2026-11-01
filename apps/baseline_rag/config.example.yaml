@@ -1,0 +1,13 @@
+# Copy to config.local.yaml and set only local, ignored paths.
+bundle: data/prepared/REPLACE_WITH_PRIVATE_BUNDLE
+base: {backend: mlx, model: models/qwen3_4b_instruct_verified}
+finetuned: {backend: mlx, model: models/qwen3_4b_instruct_verified}
+top_k: 3
+temperature: 0.0
+top_p: 1.0
+max_tokens: 512
+repetition_penalty: 1.0
+repetition_context_size: 64
+seed: 42
+baseline_retrieval: {backend: bm25}
+structured_retrieval: {backend: toc_lexical, max_evidence_chars: 12000}
