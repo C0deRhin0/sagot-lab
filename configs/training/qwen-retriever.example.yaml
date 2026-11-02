@@ -1,0 +1,32 @@
+# Prepare with export-retriever --prompt-format leaf_code_outline_v1.
+# Development candidate recipe, not a validated release. Use a new output path per run.
+adapter_path: models/adapters/retriever-run001
+batch_size: 1
+data: data/retriever/run001
+fine_tune_type: lora
+grad_accumulation_steps: 2
+grad_checkpoint: true
+iters: 320
+learning_rate: 3.0e-05
+lora_parameters:
+  dropout: 0.0
+  keys:
+  - self_attn.q_proj
+  - self_attn.k_proj
+  - self_attn.v_proj
+  - self_attn.o_proj
+  rank: 16
+  scale: 20.0
+loss_mode: leaf_code_v1
+mask_prompt: true
+max_seq_length: 1024
+model: models/qwen3_4b_instruct_verified
+num_layers: 12
+report_to: null
+save_every: 80
+seed: 42
+steps_per_eval: 80
+steps_per_report: 10
+train: true
+trust_remote_code: false
+val_batches: 26
