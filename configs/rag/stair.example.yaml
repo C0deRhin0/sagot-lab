@@ -1,0 +1,8 @@
+# Merge under structured_retrieval in configs/local.yaml after training.
+# This is a local adaptation of STAIR, not the authors' implementation.
+backend: stair
+model: models/base
+adapter: models/adapters/retriever-smoke
+max_input_tokens: 2048
+max_leaves: 128
+max_evidence_chars: 12000
