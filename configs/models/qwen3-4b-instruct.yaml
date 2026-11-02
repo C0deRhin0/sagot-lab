@@ -1,0 +1,16 @@
+support_base:
+  repo_id: mlx-community/Qwen3-4B-Instruct-2507-4bit
+  revision: 50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b
+  upstream_model: Qwen/Qwen3-4B-Instruct-2507
+  local_path: models/qwen3_4b_instruct_verified
+  license: apache-2.0
+  quantization_bits: 4
+  download_path: models/qwen3_4b_base
+  template_source:
+    repo_id: Qwen/Qwen3-4B-Instruct-2507
+    revision: cdbee75f17c01a7cc42f958dc650907174af0554
+    filename: tokenizer_config.json
+    sha256: a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3
+    preparation_script: scripts/prepare_qwen_artifact.py
+retriever_base: same pinned artifact, separately trained ToC adapter
+status: development candidate; promote only after generated-answer and retrieval validation
