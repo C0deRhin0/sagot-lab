@@ -1,0 +1,17 @@
+{
+  "data_reviewed": false,
+  "semantic_leakage_reviewed": false,
+  "policy_reviewed": false,
+  "baseline_reviewed": false,
+  "model_license_reviewed": false,
+  "base_model_id": null,
+  "base_revision": null,
+  "model_config_sha256": null,
+  "baseline_responses": "reports/experiment_runs/baseline001/responses.jsonl",
+  "benchmark_sha256": null,
+  "sft_hashes": {
+    "train.jsonl": null,
+    "valid.jsonl": null,
+    "test.jsonl": null
+  }
+}
