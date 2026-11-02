@@ -1,0 +1,38 @@
+# Portable original-app integration; copy to an ignored *.local.yaml before editing.
+bundle: data/prepared/run001
+base:
+  backend: ollama_generate
+  model: llama3.2:3b
+  options:
+    temperature: 0.1
+    num_ctx: 4096
+finetuned:
+  backend: mlx
+  model: models/base
+  adapter: models/adapters/run001
+top_k: 10
+temperature: 0.1
+top_p: 1.0
+max_tokens: 256
+seed: 42
+structured_retrieval:
+  backend: toc_lexical
+  model: models/base
+  adapter: models/adapters/retriever-smoke
+  max_input_tokens: 2048
+  max_leaves: 128
+  max_evidence_chars: 12000
+prompt:
+  backend: frozen_python
+  path: existing_app/baseline_v1/source/backend/generation/llm.py
+  sha256: REPLACE_WITH_REVIEWED_SHA256
+baseline_retrieval:
+  backend: frozen_original
+  source_root: existing_app/baseline_v1/source
+  manifest: existing_app/baseline_v1/snapshot.json
+  python: /path/to/baseline-environment/bin/python
+  embedding_path: /path/to/reviewed/embedding-snapshot
+  qdrant_url: http://127.0.0.1:6333
+  collection_name: qlora_baseline_v1
+  corpus_reviewed: false
+  source_map: {}
