@@ -1,0 +1,31 @@
+# Context-format continuation candidate. Requires a reviewed resume_adapter_sha256 in gates.
+# Start from your own validated support adapter; this is not a release-quality guarantee.
+adapter_path: models/adapters/support-context-run001
+batch_size: 1
+data: data/prepared/context-curriculum/sft
+fine_tune_type: lora
+grad_accumulation_steps: 1
+grad_checkpoint: true
+iters: 480
+learning_rate: 2.0e-05
+lora_parameters:
+  dropout: 0.0
+  keys:
+  - self_attn.q_proj
+  - self_attn.v_proj
+  rank: 16
+  scale: 20.0
+loss_mode: assistant_only_v1
+mask_prompt: true
+max_seq_length: 1024
+model: models/qwen3_4b_instruct_verified
+num_layers: 12
+report_to: null
+resume_adapter_file: models/adapters/support-run001/adapters.safetensors
+save_every: 120
+seed: 42
+steps_per_eval: 120
+steps_per_report: 10
+train: true
+trust_remote_code: false
+val_batches: 35
