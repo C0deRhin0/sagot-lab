@@ -1,0 +1,18 @@
+# Mock answer generators + structural lexical control; not trained STAIR.
+bundle: data/stair-demo
+base:
+  backend: mock
+finetuned:
+  backend: mock
+top_k: 3
+temperature: 0.0
+top_p: 1.0
+max_tokens: 256
+seed: 42
+structured_retrieval:
+  backend: toc_lexical
+  model: models/base
+  adapter: models/adapters/retriever-smoke
+  max_input_tokens: 2048
+  max_leaves: 128
+  max_evidence_chars: 12000
