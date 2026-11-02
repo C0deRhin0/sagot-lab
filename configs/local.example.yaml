@@ -1,0 +1,27 @@
+# Same-runtime controlled comparison. Copy to local.yaml and use reviewed local artifacts.
+base:
+  backend: mlx
+  model: models/qwen3_4b_instruct_verified
+baseline_retrieval:
+  backend: bm25
+bundle: data/prepared/run001
+finetuned:
+  adapter: models/adapters/support-run001
+  backend: mlx
+  model: models/qwen3_4b_instruct_verified
+max_tokens: 512
+repetition_context_size: 64
+repetition_penalty: 1.0
+seed: 42
+structured_retrieval:
+  adapter: models/adapters/retriever-run001
+  backend: stair
+  evidence_format: heading_path_v1 # Match the support adapter training format
+  candidate_batch_size: 4
+  max_evidence_chars: 12000
+  max_input_tokens: 2048
+  max_leaves: 128
+  model: models/qwen3_4b_instruct_verified
+temperature: 0
+top_k: 3
+top_p: 1
