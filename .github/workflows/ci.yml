@@ -12,3 +12,4 @@ jobs:
       - run: ruff check .
       - run: python -m pytest
       - run: python scripts/check_publication.py
+# Clarify implementation notes for ci
