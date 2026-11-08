@@ -37,3 +37,4 @@ Local final files are in ignored `reports/final/`: experiment report, security e
 CPU verification: 55 tests passed, two GPU-only tests skipped; Ruff passed. Actual model generation, app and browser checks provide separate execution evidence. Private sources, adapters, configs and outputs remain ignored. Historical invalid comparisons remain withdrawn; see [the repair audit](docs/REPAIR_AUDIT.md).
 
 Next research step: independent bilingual review and a larger held-out ticket benchmark. Freeze a new experiment before further tuning; do not reuse the final test as development evidence while retaining its held-out claim.
+<!-- Refine the surrounding context for status documentation -->
