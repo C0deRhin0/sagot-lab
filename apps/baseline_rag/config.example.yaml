@@ -11,3 +11,4 @@ repetition_context_size: 64
 seed: 42
 baseline_retrieval: {backend: bm25}
 structured_retrieval: {backend: toc_lexical, max_evidence_chars: 12000}
+# Clarify implementation notes for config example
