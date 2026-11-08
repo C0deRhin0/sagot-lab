@@ -92,3 +92,4 @@ See [security limitations](SECURITY_NOTES.md), [data card](DATA_CARD.md), [model
 MLX-LM applies QLoRA when LoRA training uses a quantized base; this is its MLX implementation, not a claim of bitsandbytes NF4 equivalence. See [MLX-LM fine-tuning documentation](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md), [configuration example](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/examples/lora_config.yaml), and [Ollama chat API](https://docs.ollama.com/api/chat).
 
 Model and dataset licenses remain attached to their sources. No rights to third-party weights or datasets are granted by this scaffold. The project software is available under the [MIT License](LICENSE); model and dataset licenses are separate.
+<!-- Align local documentation for project documentation -->
