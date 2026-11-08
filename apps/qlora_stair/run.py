@@ -17,3 +17,4 @@ os.chdir(root.parent.parent)
 config = yaml.safe_load(config_path.read_text())
 config["application_mode"] = "F"
 serve_application(config, args.port, root / "static")
+# Document the next adjustment for run module
