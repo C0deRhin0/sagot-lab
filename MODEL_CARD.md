@@ -21,3 +21,4 @@ Foundation reference: [official Qwen3-4B-Instruct model card](https://huggingfac
 The final experiment selects the 360-step checkpoint from the completed 480-step continuation using development answer review: 36/52 combined D/F passes versus 34/52. This yields 400 parent updates plus 360 continuation updates. Final benchmark outputs are not used for selection. The unchanged base plus this adapter is the serving model; no merged weight export is required.
 
 The selected model serves the F app on port 8767. HTTP semantic checks passed 4/6 turns; a separate overlapping browser conversation passed 2/2. The original late-order message now receives a complete clarification/handoff reply; another Tagalog delivery sequence still fails. These limits are part of the release record, not claims of production readiness.
+<!-- Clarify implementation notes for model card documentation -->
