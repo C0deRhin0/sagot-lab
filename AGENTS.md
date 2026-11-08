@@ -35,4 +35,3 @@ Read [STATUS.md](STATUS.md), the [repeatable update workflow](docs/EXPERIMENTS.m
 Relevant regression coverage lives in `tests/test_completion_boundary.py`, `tests/test_model_identity.py`, `tests/test_context_curriculum.py`, `tests/test_training_gate.py`, `tests/test_web_app.py` and `tests/test_review_summary.py`. Run checks appropriate to implementation changes. Documentation-only edits do not require GPU work or another benchmark.
 
 Public text describes a portable QLoRA/retrieval experiment. Keep owner identity, raw support data, runtime configs, weights and detailed outputs in ignored/private locations. Run `scripts/check_publication.py` before publication-related handoffs. Do not publish or push merely because a local experiment finished.
-<!-- Capture a cleanup item for project documentation -->

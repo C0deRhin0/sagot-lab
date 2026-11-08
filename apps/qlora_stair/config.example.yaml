@@ -19,4 +19,3 @@ structured_retrieval:
   max_leaves: 128
   candidate_batch_size: 4
   max_evidence_chars: 12000
-# Refine the surrounding context for config example

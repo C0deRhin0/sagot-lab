@@ -31,4 +31,3 @@ Supply your own private JSONL cases with `case_id` and `turns` fields. The check
 ## Selected research release
 
 In the recorded private research run, local configurations served the selected Qwen support/retriever artifacts. Real HTTP and Chromium desktop/mobile tests verify adapter identity, unchanged reply text, conversation history and expandable retrieved references. Answer review remains mixed: the adapted app passed 4/6 HTTP turns, including the original late-order test, explicit English and code-entry follow-up; two Tagalog delivery turns failed. A separate overlapping two-turn browser chat passed 2/2. See `STATUS.md` for the frozen pilot and limitations.
-<!-- Review follow-up details for project documentation -->
