@@ -17,3 +17,4 @@ os.chdir(root.parent.parent)
 config = yaml.safe_load(config_path.read_text())
 config["application_mode"] = "B"
 serve_application(config, args.port, root / "static")
+# Align local documentation for run module
