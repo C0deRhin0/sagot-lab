@@ -22,7 +22,7 @@ Run from this directory. Python 3.11–3.13 is supported; development uses 3.13.
 ```bash
 python3.13 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[dev]'
+python -m pip install -e '.[dev,ingest]'
 qlora-support doctor
 qlora-support prepare --raw examples/synthetic --output data/demo
 qlora-support chat --config configs/demo.yaml --mode B --query 'How can I export notes?'
